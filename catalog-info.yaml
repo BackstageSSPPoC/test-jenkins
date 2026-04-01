@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-jenkins
+  description: Node app that displays time - named test-jenkins
+  annotations:
+    github.com/project-slug: BackstageSSPPoC/test-jenkins
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name: Backstage_SSP_PoC/test-jenkins/main
+    argocd/app-name: test-jenkins
+    backstage.io/kubernetes-id: test-jenkins
+    backstage.io/kubernetes-namespace: default
+
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
